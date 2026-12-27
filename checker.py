@@ -5,6 +5,8 @@ UA = "DropClock/1.0 (personal checker)"
 NBA = "https://beebom.com/nba-2k27-locker-codes/"
 FC = "https://fifauteam.com/fc-27-schedule/"
 NEWS = "https://www.operationsports.com/feed/"
+MADDEN = "https://www.ea.com/games/madden-nfl/madden-nfl-27/news"
+CFB = "https://www.ea.com/games/ea-sports-college-football/college-football-27/news"
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -38,13 +40,24 @@ def fc(page):
             out.append(("FC 27", f"{date} {line} (UK time)", FC))
     return out[:25]
 
+def ea(page, game, base):
+    out, done = [], set()
+    path = urllib.parse.urlparse(base).path + "/"
+    for href, inner in re.findall(r'<a\b[^>]*?href="([^"]+)"[^>]*>(.*?)</a>', page, re.S):
+        url = urllib.parse.urljoin(base, html.unescape(href))
+        title = re.sub(r"^(News Article|Game Updates) ", "", text(inner))
+        if path in url and title and url not in done and "Top 25" not in title:
+            done.add(url)
+            out.append((game, title, url))
+    return out[:12]
+
 def news(feed):
     games = {"Madden 27": r"madden (nfl )?27", "College Football 27": r"college football 27",
              "NBA 2K27": r"nba 2k27", "FC 27": r"\bfc ?27"}
     out = []
     for item in ET.fromstring(feed.strip()).iter("item"):
         title, link = item.findtext("title", ""), item.findtext("link", "")
-        if title:            
+        if title:
             out += [(g, title, link) for g, p in games.items() if re.search(p, title, re.I)]
     return out
 
@@ -55,7 +68,9 @@ def main():
         old = {"items": [], "seen": []}
     items, status, new = [], {}, []
     seen = set(old["seen"])
-    for name, url, parse in [("NBA codes", NBA, nba), ("FC schedule", FC, fc), ("Game news", NEWS, news)]:
+    for name, url, parse in [("NBA codes", NBA, nba), ("FC schedule", FC, fc), ("Game news", NEWS, news),
+            ("Madden news", MADDEN, lambda p: ea(p, "Madden 27", MADDEN)),
+            ("College Football news", CFB, lambda p: ea(p, "College Football 27", CFB))]:
         try:
             if not allowed(url):
                 raise RuntimeError("site does not allow automated access")
