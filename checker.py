@@ -44,7 +44,7 @@ def news(feed):
     out = []
     for item in ET.fromstring(feed.strip()).iter("item"):
         title, link = item.findtext("title", ""), item.findtext("link", "")
-        if re.search(r"ultimate team|myteam|\bmut\b|\bcut\b|locker|season|event|reward|upgrade", title, re.I):
+        if title:            
             out += [(g, title, link) for g, p in games.items() if re.search(p, title, re.I)]
     return out
 
