@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-27T05:49:02.945407+00:00",
+ "checked": "2026-12-27T07:03:36.513437+00:00",
  "status": {
   "NBA codes": "OK, 2 items",
   "FC schedule": "OK, 25 items",
-  "Game news": "OK, 0 items"
+  "Game news": "OK, 1 items"
  },
  "items": [
   {
@@ -221,6 +221,14 @@
     "24/12 18:00 17 days Frosbite Anchor (UK time)",
     "https://fifauteam.com/fc-27-schedule/"
    ]
+  },
+  {
+   "source": "Game news",
+   "v": [
+    "NBA 2K27",
+    "Xbox Free Play Days Features NBA 2K27, WWE 2K26 and PGA Tour 2K25",
+    "https://www.operationsports.com/xbox-free-play-days-features-nba-2k27-wwe-2k26-and-pga-tour-2k25/"
+   ]
   }
  ],
  "seen": [
@@ -250,6 +258,7 @@
   "FC 27|26/12 18:00 6 days Winter Wildcards Mini-Release 1 (UK time)",
   "FC 27|26/12 18:00 7 days Cavan Sullivan 87 | Winter Wildcards (UK time)",
   "NBA 2K27 code|12DAYS-HEADBAND-DIAMOND: Let It Snow Headband and Holiday Basketballs (The City) and Bonus Player XP (MyTEAM)",
-  "NBA 2K27 code|MYTEAM-THANKSGIVING: Ball Drop for a Magma Reward Player"
+  "NBA 2K27 code|MYTEAM-THANKSGIVING: Ball Drop for a Magma Reward Player",
+  "NBA 2K27|Xbox Free Play Days Features NBA 2K27, WWE 2K26 and PGA Tour 2K25"
  ]
 }
