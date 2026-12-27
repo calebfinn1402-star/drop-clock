@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drop Clock</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.45 "Trebuchet MS",system-ui,sans-serif;max-width:680px;margin:auto;padding:20px;overflow-wrap:anywhere}li{margin:10px 0}</style>
+<h1>Drop Clock</h1><p id="when">Loading…</p><div id="out"></div><h2>Source checks</h2><ul id="st"></ul>
+<script>
+const el=(p,tag,txt)=>{const n=document.createElement(tag);n.textContent=txt||"";p.append(n);return n};
+fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+ when.textContent="Last checked "+new Date(d.checked).toLocaleString();
+ for(const g of ["FC 27","Madden 27","NBA 2K27","NBA 2K27 code","College Football 27"]){
+  el(out,"h2",g==="NBA 2K27 code"?"NBA 2K27 locker codes":g);const ul=el(out,"ul");
+  const list=d.items.filter(i=>i.v[0]===g);if(!list.length)el(ul,"li","Nothing found yet.");
+  list.forEach(i=>{const a=el(el(ul,"li"),"a",i.v[1]);if(/^https:/.test(i.v[2]))a.href=i.v[2]})}
+ for(const k in d.status)el(st,"li",k+": "+d.status[k]);
+}).catch(()=>when.textContent="No results yet. Run the check in GitHub Actions.");
+</script></html>
