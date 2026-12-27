@@ -1,9 +1,11 @@
 {
- "checked": "2026-12-27T08:54:01.398136+00:00",
+ "checked": "2026-12-27T09:03:19.985228+00:00",
  "status": {
   "NBA codes": "OK, 2 items",
   "FC schedule": "OK, 25 items",
-  "Game news": "OK, 1 items"
+  "Game news": "OK, 1 items",
+  "Madden news": "OK, 12 items",
+  "College Football news": "OK, 4 items"
  },
  "items": [
   {
@@ -229,9 +231,141 @@
     "Xbox Free Play Days Features NBA 2K27, WWE 2K26 and PGA Tour 2K25",
     "https://www.operationsports.com/xbox-free-play-days-features-nba-2k27-wwe-2k26-and-pga-tour-2k25/"
    ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "December 16, 2026 MCS PRO LEAGUE: PLAYOFFS - EVERYTHING YOU NEED TO KNOW",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-playoffs"
+   ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "December 14, 2026 MCS PRO LEAGUE: ZERO CHILL - EVERYTHING YOU NEED TO KNOW",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-zero-chill"
+   ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "December 3, 2026 Madden NFL 27 - Welcome to Zero Chill",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-zero-chill-program"
+   ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "November 17, 2026 Madden NFL 27 Title Update November 18, 2026",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-title-update-november-18"
+   ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "November 17, 2026 Madden NFL 27 Gridiron Notes: FASTEST MADDEN EVER",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-27-the-fastest-madden-ever"
+   ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "November 9, 2026 MCS Pro League: Most Feared - Everything You Need to Know",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-most-feared"
+   ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "October 21, 2026 Madden NFL 27 Ultimate Team - Season 3",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-27-season-3"
+   ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "October 20, 2026 Madden NFL 27 Title Update October 21, 2026",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/madden-nfl-27-title-update-october-21"
+   ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "October 15, 2026 Madden NFL 27 Most Feared MUT Program",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/m27-most-feared-mut-program"
+   ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "October 5, 2026 MCS Pro League: Breakouts - Everything You Need to Know",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/mcs-pro-league-breakouts"
+   ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "September 25, 2026 Madden NFL 27 Evos - Everything You Need to Know",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/m27-evos-everything-you-need-to-know-evolutions"
+   ]
+  },
+  {
+   "source": "Madden news",
+   "v": [
+    "Madden 27",
+    "September 15, 2026 Madden NFL 27 Game Time MUT Program Guide",
+    "https://www.ea.com/games/madden-nfl/madden-nfl-27/news/m27-game-time"
+   ]
+  },
+  {
+   "source": "College Football news",
+   "v": [
+    "College Football 27",
+    "December 16, 2026 College Football 27 Ultimate Team - Season 5",
+    "https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb27-season-5"
+   ]
+  },
+  {
+   "source": "College Football news",
+   "v": [
+    "College Football 27",
+    "December 10, 2026 College Football 27 Permafrost Program",
+    "https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb27-cut-permafrost"
+   ]
+  },
+  {
+   "source": "College Football news",
+   "v": [
+    "College Football 27",
+    "November 6, 2026 College Football 27 Ultimate Team - Season 4",
+    "https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb27-season-4"
+   ]
+  },
+  {
+   "source": "College Football news",
+   "v": [
+    "College Football 27",
+    "October 16, 2026 College Football 27 Nightmares Program",
+    "https://www.ea.com/games/ea-sports-college-football/college-football-27/news/cfb27-cut-nightmares"
+   ]
   }
  ],
  "seen": [
+  "College Football 27|December 10, 2026 College Football 27 Permafrost Program",
+  "College Football 27|December 16, 2026 College Football 27 Ultimate Team - Season 5",
+  "College Football 27|November 6, 2026 College Football 27 Ultimate Team - Season 4",
+  "College Football 27|October 16, 2026 College Football 27 Nightmares Program",
   "FC 27|24/12 18:00 17 days Frosbite Anchor (UK time)",
   "FC 27|25/12 18:00 1 day WW Christmas Challenge Flash Jumbo Gold Players Pack (UK time)",
   "FC 27|25/12 18:00 14 days Uli Hoene\u00df 89 | Hero (UK time)",
@@ -257,6 +391,18 @@
   "FC 27|26/12 18:00 2 days Silver Stars 2x 85+ Players (UK time)",
   "FC 27|26/12 18:00 6 days Winter Wildcards Mini-Release 1 (UK time)",
   "FC 27|26/12 18:00 7 days Cavan Sullivan 87 | Winter Wildcards (UK time)",
+  "Madden 27|December 14, 2026 MCS PRO LEAGUE: ZERO CHILL - EVERYTHING YOU NEED TO KNOW",
+  "Madden 27|December 16, 2026 MCS PRO LEAGUE: PLAYOFFS - EVERYTHING YOU NEED TO KNOW",
+  "Madden 27|December 3, 2026 Madden NFL 27 - Welcome to Zero Chill",
+  "Madden 27|November 17, 2026 Madden NFL 27 Gridiron Notes: FASTEST MADDEN EVER",
+  "Madden 27|November 17, 2026 Madden NFL 27 Title Update November 18, 2026",
+  "Madden 27|November 9, 2026 MCS Pro League: Most Feared - Everything You Need to Know",
+  "Madden 27|October 15, 2026 Madden NFL 27 Most Feared MUT Program",
+  "Madden 27|October 20, 2026 Madden NFL 27 Title Update October 21, 2026",
+  "Madden 27|October 21, 2026 Madden NFL 27 Ultimate Team - Season 3",
+  "Madden 27|October 5, 2026 MCS Pro League: Breakouts - Everything You Need to Know",
+  "Madden 27|September 15, 2026 Madden NFL 27 Game Time MUT Program Guide",
+  "Madden 27|September 25, 2026 Madden NFL 27 Evos - Everything You Need to Know",
   "NBA 2K27 code|12DAYS-HEADBAND-DIAMOND: Let It Snow Headband and Holiday Basketballs (The City) and Bonus Player XP (MyTEAM)",
   "NBA 2K27 code|MYTEAM-THANKSGIVING: Ball Drop for a Magma Reward Player",
   "NBA 2K27|Xbox Free Play Days Features NBA 2K27, WWE 2K26 and PGA Tour 2K25"
