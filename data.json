@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T17:52:38.205399+00:00",
+ "checked": "2026-12-31T18:55:19.358539+00:00",
  "status": {
   "NBA codes": "OK, 2 items",
   "FC schedule": "OK, 25 items",
@@ -28,6 +28,14 @@
    "source": "FC schedule",
    "v": [
     "FC 27",
+    "31/12 18:00 17 days Ice Cold Finisher (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
     "31/12 18:00 7 days James Rodr\u00edguez 87 | Winter Wildcards (UK time)",
     "https://fifauteam.com/fc-27-schedule/"
    ]
@@ -37,6 +45,38 @@
    "v": [
     "FC 27",
     "31/12 18:00 7 days Marquee Matchups W15 Jumbo Mixed Electrum Players Pack (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "31/12 18:00 8 days Tradeable 3x 85+ Upgrade 3x 85+ Players (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "31/12 18:00 7 days Weekly Rush Points 100 PL Barclaysmen Tokens (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "31/12 18:00 14 days Season 3 SP Chase 2,000 SP (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "31/12 18:00 14 days The Citizens\u2019 Breakthrough Loan Player Item (UK time)",
     "https://fifauteam.com/fc-27-schedule/"
    ]
   },
@@ -181,46 +221,6 @@
    "v": [
     "FC 27",
     "26/12 18:00 17 days Inside the Storm (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "26/12 18:00 14 days Bukayo Saka 89 | Winter Wildcards (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "26/12 18:00 7 days Cavan Sullivan 87 | Winter Wildcards (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "26/12 18:00 14 days 1 of 3 86+ Hero Player Pick 1x 86+ Base or US Hero (1/3) (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "26/12 18:00 2 days FC Pro Bonus 1x 84+ Player Pick (1/2) (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "26/12 18:00 2 days Silver Stars 2x 85+ Players (UK time)",
     "https://fifauteam.com/fc-27-schedule/"
    ]
   },
@@ -412,8 +412,13 @@
   "FC 27|30/12 18:00 3 days Winter Wildcards Challenge 5 Large Gold Pack (UK time)",
   "FC 27|30/12 18:00 7 days TOTW Week 16 Team of the Week (UK time)",
   "FC 27|30/12 18:00 7 days V\u00edctor Mu\u00f1oz 88 | Winter Wildcards (UK time)",
+  "FC 27|31/12 18:00 14 days Season 3 SP Chase 2,000 SP (UK time)",
+  "FC 27|31/12 18:00 14 days The Citizens\u2019 Breakthrough Loan Player Item (UK time)",
+  "FC 27|31/12 18:00 17 days Ice Cold Finisher (UK time)",
   "FC 27|31/12 18:00 7 days James Rodr\u00edguez 87 | Winter Wildcards (UK time)",
   "FC 27|31/12 18:00 7 days Marquee Matchups W15 Jumbo Mixed Electrum Players Pack (UK time)",
+  "FC 27|31/12 18:00 7 days Weekly Rush Points 100 PL Barclaysmen Tokens (UK time)",
+  "FC 27|31/12 18:00 8 days Tradeable 3x 85+ Upgrade 3x 85+ Players (UK time)",
   "Madden 27|December 14, 2026 MCS PRO LEAGUE: ZERO CHILL - EVERYTHING YOU NEED TO KNOW",
   "Madden 27|December 16, 2026 MCS PRO LEAGUE: PLAYOFFS - EVERYTHING YOU NEED TO KNOW",
   "Madden 27|December 3, 2026 Madden NFL 27 - Welcome to Zero Chill",
