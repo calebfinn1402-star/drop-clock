@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T17:43:51.348076+00:00",
+ "checked": "2027-01-01T18:56:48.095298+00:00",
  "status": {
   "NBA codes": "OK, 2 items",
   "FC schedule": "OK, 25 items",
@@ -22,6 +22,78 @@
     "NBA 2K27 code",
     "MYTEAM-THANKSGIVING: Ball Drop for a Magma Reward Player",
     "https://beebom.com/nba-2k27-locker-codes/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "01/01 18:00 7 days Running Riot Team 1 (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "01/01 18:00 17 days Hot Streak (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "01/01 18:00 7 days Ferm\u00edn L\u00f3pez 88 | Running Riot (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "01/01 18:00 7 days Derry Scherhant 87 | Running Riot (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "01/01 18:00 3 days New Year\u2019s Day Challenge Giant Gold Pack (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "01/01 18:00 7 days 83+ TOTW Upgrade 1x 83+ TOTW 1-16 Player (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "01/01 18:00 4 days Formation Champions Objective 50 Champions Tokens (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "01/01 18:00 7 days League Titans James Trafford | 86 | Running Riot (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
+   ]
+  },
+  {
+   "source": "FC schedule",
+   "v": [
+    "FC 27",
+    "01/01 18:00 7 days Ultimate Gauntlet 7 Ivan Toney | 87 | Running Riot (UK time)",
+    "https://fifauteam.com/fc-27-schedule/"
    ]
   },
   {
@@ -149,78 +221,6 @@
    "v": [
     "FC 27",
     "28/12 18:00 17 days Frost Layer (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "28/12 18:00 7 days Jobe Bellingham 88 | Winter Wildcards (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "28/12 18:00 7 days 1 of 4 80+ Gold Player Pick 1x 80+ Player Pick (1/4) (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "28/12 18:00 2 days Snowy Showoff 4x 84+ Players (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "27/12 18:00 17 days Intercept+ (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "27/12 18:00 7 days Jules Kound\u00e9 88 | Winter Wildcards (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "27/12 18:00 21 days Claudio Marchisio 89 | Hero (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "27/12 18:00 3 days Winter Wildcards Challenge 4 Small Mixed Players Pack (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "26/12 18:00 6 days Winter Wildcards Mini-Release 1 (UK time)",
-    "https://fifauteam.com/fc-27-schedule/"
-   ]
-  },
-  {
-   "source": "FC schedule",
-   "v": [
-    "FC 27",
-    "26/12 18:00 17 days Inside the Storm (UK time)",
     "https://fifauteam.com/fc-27-schedule/"
    ]
   },
@@ -366,6 +366,15 @@
   "College Football 27|December 16, 2026 College Football 27 Ultimate Team - Season 5",
   "College Football 27|November 6, 2026 College Football 27 Ultimate Team - Season 4",
   "College Football 27|October 16, 2026 College Football 27 Nightmares Program",
+  "FC 27|01/01 18:00 17 days Hot Streak (UK time)",
+  "FC 27|01/01 18:00 3 days New Year\u2019s Day Challenge Giant Gold Pack (UK time)",
+  "FC 27|01/01 18:00 4 days Formation Champions Objective 50 Champions Tokens (UK time)",
+  "FC 27|01/01 18:00 7 days 83+ TOTW Upgrade 1x 83+ TOTW 1-16 Player (UK time)",
+  "FC 27|01/01 18:00 7 days Derry Scherhant 87 | Running Riot (UK time)",
+  "FC 27|01/01 18:00 7 days Ferm\u00edn L\u00f3pez 88 | Running Riot (UK time)",
+  "FC 27|01/01 18:00 7 days League Titans James Trafford | 86 | Running Riot (UK time)",
+  "FC 27|01/01 18:00 7 days Running Riot Team 1 (UK time)",
+  "FC 27|01/01 18:00 7 days Ultimate Gauntlet 7 Ivan Toney | 87 | Running Riot (UK time)",
   "FC 27|24/12 18:00 17 days Frosbite Anchor (UK time)",
   "FC 27|25/12 18:00 1 day WW Christmas Challenge Flash Jumbo Gold Players Pack (UK time)",
   "FC 27|25/12 18:00 14 days Uli Hoene\u00df 89 | Hero (UK time)",
